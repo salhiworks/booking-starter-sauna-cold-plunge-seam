@@ -1,0 +1,17 @@
+{
+  "photos": [
+    {"name": "hot", "master": "hot-glow", "ratio": "16:9", "width": 2400, "widths": [800, 1200, 1800, 2400], "quality": 60},
+    {"name": "cold", "master": "cold-wide", "ratio": "16:9", "width": 2400, "widths": [800, 1200, 1800, 2400], "quality": 60},
+    {"name": "hot-tall", "master": "hot-tall-glow", "ratio": "9:16", "width": 1170, "widths": [480, 780, 1170], "quality": 52},
+    {"name": "cold-tall", "master": "cold-tall", "ratio": "9:16", "width": 1170, "widths": [480, 780, 1170], "quality": 52},
+    {"name": "handle", "master": "handle", "ratio": "2648:829", "width": 900, "widths": [450, 900], "alpha": true, "pad": 0, "position": "right", "quality": 62},
+    {"name": "room-hot", "master": "room-hot", "ratio": "16:9", "width": 1800, "widths": [800, 1200, 1800]},
+    {"name": "room-cold", "master": "room-cold", "ratio": "3:4", "width": 1200, "widths": [500, 800, 1200]},
+    {"name": "room-rest", "master": "room-rest", "ratio": "16:9", "width": 1800, "widths": [800, 1200, 1800]},
+    {"name": "hats", "master": "hats", "ratio": "3:4", "width": 1050, "widths": [500, 900, 1050], "quality": 46},
+    {"name": "snow-window", "master": "snow-window", "ratio": "16:9", "width": 1600, "widths": [800, 1200, 1600]},
+    {"name": "ladle", "master": "ladle", "ratio": "16:9", "width": 1800, "widths": [800, 1200, 1800]},
+    {"name": "door", "master": "door", "ratio": "4:5", "width": 1200, "widths": [500, 900, 1200], "quality": 46},
+    {"name": "footprints", "master": "footprints-4", "ratio": "16:9", "width": 1800, "widths": [800, 1200, 1800]}
+  ]
+}
