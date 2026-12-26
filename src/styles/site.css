@@ -467,3 +467,14 @@ section { scroll-margin-top: var(--head); }
     background: linear-gradient(#0b1013 8rem, transparent 0);
   }
 }
+
+/* Long business names: src/lib/nameFit.ts marks them on <html>, and each takes the room this header really has. Short names stay as drawn. */
+[data-name] .site-header .wordmark { line-height: 1.1; }
+[data-name='long'] .site-header .wordmark { font-size: clamp(0.9375rem, 5.44vw, 1.28125rem); }
+[data-name] .btn--header { flex: none; white-space: nowrap; }
+@media (min-width: 768px) {
+  [data-name] .site-header .wordmark { flex-shrink: 1000; min-width: min-content; white-space: normal; text-wrap: balance; }
+  .site-header .wordmark__seam { flex: none; }
+  [data-name='long'] .site-header .wordmark { font-size: 1.46875rem; }
+  [data-name] .site-nav a { white-space: nowrap; }
+}
